@@ -113,8 +113,8 @@ export const HY_LAB_APPS: LabApp[] = [
     categoryLabel: '20 Board Games',
     description:
       'Twenty classic tabletop favorites in one app — including Ludo, Chess, Carrom, Checkers, and more.',
-    url: 'https://board-20.netlify.app/',
-    domain: 'board-20.netlify.app',
+    url: 'https://board-20.hasanyunus779.workers.dev/',
+    domain: 'board-20.hasanyunus779.workers.dev',
     image: boardTwentyImg,
     imageAlt: 'Walnut and travertine game board with chess knight, carrom striker, wooden checkers, and ivory dice',
     fallbackTone: 'from-[#EAE8E3] to-[#DBD7CF]',
