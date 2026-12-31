@@ -1,0 +1,6 @@
+{
+  "name": "HY-Lab",
+  "description": "A curated hub of six focused web applications and creative tools crafted by HY-Lab.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
