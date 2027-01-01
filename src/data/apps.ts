@@ -38,8 +38,8 @@ export const HY_LAB_APPS: LabApp[] = [
     categoryLabel: 'Photo Editor',
     description:
       'A focused browser photo editor for quick adjustments, color tuning, filters, and clean visual finishing.',
-    url: 'https://art-studio-hy.netlify.app/',
-    domain: 'art-studio-hy.netlify.app',
+    url: 'https://art-studio.hasanyunus779.workers.dev/',
+    domain: 'art-studio.hasanyunus779.workers.dev',
     image: artStudioImg,
     imageAlt: 'Overhead view of printed photo contact sheets, loupe magnifier, and amber and cobalt color filters on stone',
     fallbackTone: 'from-[#E8ECF2] to-[#D8E1EC]',
@@ -83,8 +83,8 @@ export const HY_LAB_APPS: LabApp[] = [
     categoryLabel: 'Video Editor',
     description:
       'A sleek browser video editor built to trim, cut, and shape raw clips into crisp final edits fast.',
-    url: 'https://hy-lab-videocut.netlify.app/',
-    domain: 'hy-lab-videocut.netlify.app',
+    url: 'https://hy-lab.hasanyunus779.workers.dev/',
+    domain: 'hy-lab.hasanyunus779.workers.dev',
     image: videoCutImg,
     imageAlt: 'Brushed aluminum editing dial, matte black cinema lens, and glass prism on dark slate',
     fallbackTone: 'from-[#2A2D32] to-[#1A1C20]',
